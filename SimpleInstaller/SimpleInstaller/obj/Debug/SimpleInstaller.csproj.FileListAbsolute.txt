@@ -1,0 +1,8 @@
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\obj\Debug\SimpleInstaller.Properties.Resources.resources
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\obj\Debug\SimpleInstaller.csproj.GenerateResource.cache
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\obj\Debug\SimpleInstaller.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\bin\Debug\SimpleInstaller.exe.config
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\bin\Debug\SimpleInstaller.exe
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\bin\Debug\SimpleInstaller.pdb
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\obj\Debug\SimpleInstaller.exe
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller\obj\Debug\SimpleInstaller.pdb

@@ -1,0 +1,6 @@
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\bin\Debug\SimpleInstaller_Raw.exe.config
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\bin\Debug\SimpleInstaller_Raw.exe
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\bin\Debug\SimpleInstaller_Raw.pdb
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\obj\Debug\SimpleInstaller_Raw.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\obj\Debug\SimpleInstaller_Raw.exe
+C:\Users\Aleksandr\source\repos\SimpleInstaller\SimpleInstaller_Raw\obj\Debug\SimpleInstaller_Raw.pdb
